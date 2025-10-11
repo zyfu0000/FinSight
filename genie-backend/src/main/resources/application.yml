@@ -37,8 +37,8 @@ logging:
     root: INFO
 llm:
   default:
-    base_url: '<input llm server here>'
-    apikey: '<input llm key here>'
+    base_url: 'https://api.openai-proxy.org/v1'
+    apikey: 'sk-1w6vSjlmFNVvHZ0jll4GZMhs94snV8x2h6OfugzXrNYW4jVV'
     interface_url: '/chat/completions'
     model: gpt-4.1
     max_tokens: 16384
